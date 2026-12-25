@@ -1,6 +1,6 @@
 import uuid
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 
 def render_doc(context: dict, filepath: str) -> str:
